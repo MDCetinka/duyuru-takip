@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Duyurular</title>
+<style>
+:root{color-scheme:light dark;--zemin:#f5f6f4;--kart:#fff;--yazi:#1c2420;--soluk:#5c6962;--cizgi:#dce1dd;--vurgu:#0b6b50;--vurgu-yazi:#fff;--uyari:#9a3b12}
+@media(prefers-color-scheme:dark){:root{--zemin:#131715;--kart:#1c211e;--yazi:#e8ece9;--soluk:#9ba8a1;--cizgi:#2f3632;--vurgu:#6fd0ae;--vurgu-yazi:#0d1f18;--uyari:#f0a37e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:16px/1.45 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:1.6rem;margin:0}
+#zaman{color:var(--soluk);margin:2px 0 16px;font-size:.9rem}
+input[type=search]{width:100%;padding:11px 14px;font:inherit;color:inherit;background:var(--kart);border:1px solid var(--cizgi);border-radius:8px}
+.secim{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.secim button{font:inherit;font-size:.92rem;min-height:40px;padding:6px 14px;border-radius:20px;border:1px solid var(--cizgi);background:var(--kart);color:inherit;cursor:pointer}
+.secim button[aria-pressed=true]{background:var(--vurgu);color:var(--vurgu-yazi);border-color:var(--vurgu)}
+:focus-visible{outline:2px solid var(--vurgu);outline-offset:2px}
+label{display:flex;gap:8px;align-items:center;min-height:36px;color:var(--soluk);font-size:.92rem}
+h2{font-size:1rem;margin:26px 0 8px}
+ul{list-style:none;margin:0;padding:0;background:var(--kart);border:1px solid var(--cizgi);border-radius:10px;overflow:hidden}
+li+li{border-top:1px solid var(--cizgi)}
+li a{display:block;padding:12px 14px;color:inherit;text-decoration:none;overflow-wrap:anywhere}
+li a:hover .b{text-decoration:underline}
+.b{font-weight:550}
+.a{display:block;color:var(--soluk);font-size:.86rem;margin-top:3px}
+#sorun{color:var(--uyari);font-size:.92rem}
+#sorun a{color:inherit}
+#daha{width:100%;margin-top:16px;padding:12px;font:inherit;border:1px solid var(--cizgi);border-radius:8px;background:var(--kart);color:inherit;cursor:pointer}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<h1>Duyurular</h1>
+<p id="zaman">Yükleniyor…</p>
+<input type="search" id="ara" placeholder="Üniversite, kurum veya kelime ara" aria-label="Duyurularda ara">
+<div class="secim" id="kat"></div>
+<label><input type="checkbox" id="hepsi"> Bildirim gönderilmeyen diğer duyuruları da göster</label>
+<div id="sorun"></div>
+<div id="liste"></div>
+<button id="daha" hidden>Daha fazla göster</button>
+</main>
+<script>
+const $=i=>document.getElementById(i),el=(t,c,m)=>{const e=document.createElement(t);if(c)e.className=c;if(m)e.textContent=m;return e};
+const sade=s=>s.replace(/[ıİ]/g,"i").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"");
+let veri,kat="Tümü",adet=100;
+function link(a,u){if(/^https?:\/\//.test(u)){a.href=u;a.target="_blank";a.rel="noopener"}return a}
+function ciz(){
+  const q=sade($("ara").value).split(/\s+/).filter(Boolean);
+  const l=veri.duyurular.filter(d=>(kat==="Tümü"||d.kategori===kat)&&($("hepsi").checked||d.ilgili)&&q.every(k=>sade(d.baslik+" "+d.kaynak).includes(k)));
+  const kok=$("liste");kok.replaceChildren();let grup,ul;
+  for(const d of l.slice(0,adet)){
+    const g=d.ilk_tarama?"Takip başladığında yayında olanlar":new Date(d.gorulme).toLocaleDateString("tr-TR",{day:"numeric",month:"long",weekday:"long"});
+    if(g!==grup){grup=g;kok.append(el("h2","",g));ul=el("ul");kok.append(ul)}
+    const li=el("li"),a=link(el("a"),d.url);
+    a.append(el("span","b",d.baslik),el("span","a",d.kaynak+(d.son_basvuru?" · Son başvuru: "+d.son_basvuru:"")));
+    li.append(a);ul.append(li)}
+  if(!l.length)kok.append(el("p","","Bu seçime uyan duyuru yok."));
+  $("daha").hidden=l.length<=adet}
+function sec(k){kat=k;adet=100;for(const b of $("kat").children)b.setAttribute("aria-pressed",b.textContent===k);ciz()}
+$("ara").oninput=$("hepsi").onchange=()=>{adet=100;ciz()};
+$("daha").onclick=()=>{adet+=100;ciz()};
+fetch("veriler.json?"+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(v=>{
+  veri=v;v.duyurular.sort((a,b)=>a.ilk_tarama-b.ilk_tarama||(b.gorulme>a.gorulme)-(b.gorulme<a.gorulme));
+  $("zaman").textContent="Son tarama: "+new Date(v.guncelleme).toLocaleString("tr-TR",{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"});
+  for(const k of ["Tümü",...new Set(v.duyurular.map(d=>d.kategori))]){const b=el("button","",k);b.onclick=()=>sec(k);$("kat").append(b)}
+  for(const [ad,s] of Object.entries(v.kaynaklar))if(s.hata){const p=el("p","","Son taramada okunamadı: ");p.append(link(el("a","",ad),s.url));$("sorun").append(p)}
+  sec("Tümü")}).catch(()=>{$("zaman").textContent="Duyurular yüklenemedi. Sayfayı yenileyin."});
+</script>
+</body>
+</html>
