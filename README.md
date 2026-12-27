@@ -1,6 +1,6 @@
 # Duyuru takip
 
-Seçilen siteleri her gün 07:17 ile 23:17 arasında 2 saatte bir tarar. İlgili yeni duyuruları Telegram'a yollar, tümünü web sayfasında listeler. GitHub'ın zamanlaması yoğunlukta gecikebilir.
+Seçilen siteleri 2 günde bir (ayın tek günlerinde, saat 09:00 civarında) tarar. İlgili yeni duyuruları Telegram'a yollar, tümünü web sayfasında listeler. GitHub'ın zamanlaması yoğunlukta gecikebilir.
 
 ## Site eklemek
 `kaynaklar.json` dosyasındaki `kaynaklar` listesine bir satır ekleyin:

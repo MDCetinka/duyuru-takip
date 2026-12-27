@@ -55,7 +55,7 @@ class T(unittest.TestCase):
         k = {**K, "yerel": True}; b = tara.ayikla(sayfa((1, "Yeni burs başvurusu")), k)
         z = "2026-12-27T10:00:00+00:00"; kayit = {"X": {"zaman": z, "duyurular": b}}
         self.assertEqual(tara.yerel_getir(k, kayit, "2026-12-28T10:00:00+00:00"), (b, None))
-        self.assertIn("gündür", tara.yerel_getir(k, kayit, "2026-12-31T10:00:00+00:00")[1])
+        self.assertIn("gündür", tara.yerel_getir(k, kayit, "2027-01-03T10:00:00+00:00")[1])
         self.assertTrue(tara.yerel_getir(k, {}, z)[1])
 
     def test_yerel_degismeyen_liste_yazilmaz(self):

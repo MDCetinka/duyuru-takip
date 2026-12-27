@@ -26,9 +26,9 @@ VERI = KOK / "docs" / "veriler.json"
 YEREL = KOK / "yerel.json"
 UA = "Mozilla/5.0 (compatible; DuyuruTakip/1.0)"
 EN_FAZLA = 2000          # saklanan duyuru sayısı
-HATA_ESIGI = 6           # art arda bu kadar başarısız taramada bir kez uyar
+HATA_ESIGI = 3           # art arda bu kadar başarısız taramada bir kez uyar
 YEREL_TAZELEME = 20       # değişiklik olmasa da bu kadar saatte bir yerel.json yenilenir
-YEREL_BAYAT = 72          # bu kadar saat haber gelmezse uyar
+YEREL_BAYAT = 120         # bu kadar saat haber gelmezse uyar
 MESAJ_SINIRI = 3800      # Telegram sınırı 4096
 AKADEMIK = re.compile(r"\b(ogretim (uye|eleman|gorevli)|arastirma gorevli)")
 TARIH_ONEKI = re.compile(r"^(\d{1,2} \w{3,} \d{4} \d{2}:\d{2}|\d{2}\.\d{2}\.\d{4}) (?!tarih)", re.I)
@@ -65,15 +65,15 @@ class Linkler(HTMLParser):
 
 def indir(url):
     istek = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "tr"})
-    for deneme in range(2):
+    for deneme in range(3):
         try:
             with urllib.request.urlopen(istek, timeout=30) as y:
                 ham, kod = y.read(), y.headers.get_content_charset()
             break
         except OSError:
-            if deneme:
+            if deneme == 2:
                 raise
-            time.sleep(3)
+            time.sleep(10)
     for k in (kod, "utf-8", "cp1254"):
         try:
             return ham.decode(k)
