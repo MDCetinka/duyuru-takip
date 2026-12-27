@@ -1,15 +1,15 @@
 {
- "guncelleme": "2026-12-27T18:20:39+00:00",
+ "guncelleme": "2026-12-27T19:09:25+00:00",
  "kaynaklar": {
   "ÖSYM": {
    "url": "https://www.osym.gov.tr/",
-   "son_basari": "2026-12-27T18:20:39+00:00",
+   "son_basari": "2026-12-27T19:09:25+00:00",
    "hata": null,
    "hata_sayisi": 0
   },
   "YÖK": {
    "url": "https://www.yok.gov.tr/tr/announcements",
-   "son_basari": "2026-12-27T18:20:39+00:00",
+   "son_basari": "2026-12-27T19:09:25+00:00",
    "hata": null,
    "hata_sayisi": 0
   },
@@ -17,23 +17,23 @@
    "url": "https://www.memurlar.net/ilankategori/akademik-ilanlar-vakif",
    "son_basari": "2026-12-27T17:04:28+00:00",
    "hata": "HTTPError: HTTP Error 403: Forbidden",
-   "hata_sayisi": 2
+   "hata_sayisi": 3
   },
   "TÜBİTAK": {
    "url": "https://tubitak.gov.tr/tr/duyuru",
-   "son_basari": "2026-12-27T18:20:39+00:00",
+   "son_basari": "2026-12-27T19:09:25+00:00",
    "hata": null,
    "hata_sayisi": 0
   },
   "Türkiye Bursları": {
    "url": "https://www.turkiyeburslari.gov.tr/",
-   "son_basari": "2026-12-27T18:20:39+00:00",
+   "son_basari": "2026-12-27T19:09:25+00:00",
    "hata": null,
    "hata_sayisi": 0
   },
   "MEB Yurt Dışı Eğitim": {
    "url": "https://yyegm.meb.gov.tr/",
-   "son_basari": "2026-12-27T18:20:39+00:00",
+   "son_basari": "2026-12-27T19:09:25+00:00",
    "hata": null,
    "hata_sayisi": 0
   },
@@ -41,17 +41,17 @@
    "url": "https://kamuilan.sbb.gov.tr/",
    "son_basari": "2026-12-27T17:04:28+00:00",
    "hata": "HTTPError: HTTP Error 403: Forbidden",
-   "hata_sayisi": 2
+   "hata_sayisi": 3
   },
   "İŞKUR": {
    "url": "https://www.iskur.gov.tr/duyurular/",
-   "son_basari": "2026-12-27T18:20:39+00:00",
+   "son_basari": "2026-12-27T19:09:25+00:00",
    "hata": null,
    "hata_sayisi": 0
   },
   "IEU": {
    "url": "https://www.ieu.edu.tr/tr/announcements/type/all",
-   "son_basari": "2026-12-27T18:20:39+00:00",
+   "son_basari": "2026-12-27T19:09:25+00:00",
    "hata": null,
    "hata_sayisi": 0
   }
@@ -187,7 +187,7 @@
    "gorulme": "2026-12-27T17:55:59+00:00",
    "ilk_tarama": false,
    "ilgili": true,
-   "bekliyor": true
+   "bekliyor": false
   },
   {
    "id": "447d889eab5eb938",
