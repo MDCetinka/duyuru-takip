@@ -1,6 +1,7 @@
 """Windows görevi: GitHub'dan okunamayan siteleri bu bilgisayardan tarar, sonucu depoya gönderir.
 
-Kendi ayrı kopyasında çalışır; o kopyadaki değişiklikler her seferinde GitHub'daki hale döndürülür.
+Güvenlik: bu dosya ve yanındaki tara.py, bilgisayardaki sabit "kod" klasöründen çalışır.
+GitHub'dan inen "depo" klasöründen yalnızca kaynaklar.json veri olarak okunur, hiçbir kod çalıştırılmaz.
 Bildirimi GitHub yollar, burada hiçbir anahtar tutulmaz.
 """
 import datetime as dt
@@ -9,13 +10,14 @@ import subprocess
 import sys
 from pathlib import Path
 
-KOK = Path(__file__).resolve().parent
-GUNLUK = KOK.parent / "gunluk.txt"
+KOD = Path(__file__).resolve().parent
+DEPO = KOD.parent / "depo"
+GUNLUK = KOD.parent / "gunluk.txt"
 ORTAM = {**os.environ, "GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "never", "PYTHONIOENCODING": "utf-8"}
 
 
 def calistir(*komut, zorunlu=True):
-    s = subprocess.run(komut, cwd=KOK, env=ORTAM, capture_output=True, text=True, encoding="utf-8",
+    s = subprocess.run(komut, cwd=DEPO, env=ORTAM, capture_output=True, text=True, encoding="utf-8",
                        errors="replace", timeout=240, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
     if zorunlu and s.returncode:
         raise RuntimeError(f"{' '.join(komut[:3])}: {(s.stdout + s.stderr).strip()[-400:]}")
@@ -23,12 +25,13 @@ def calistir(*komut, zorunlu=True):
 
 
 def gorev():
-    if not (KOK.parent / "gorev-kopyasi").exists():
-        raise RuntimeError("Bu betik yalnızca görevin kendi kopyasında çalışır.")
+    if KOD.name != "kod" or not (DEPO / ".git").is_dir():
+        raise RuntimeError("Bu betik yalnızca görevin kendi klasöründe çalışır.")
     for deneme in range(3):
         calistir("git", "fetch", "-q", "origin", "main")
         calistir("git", "reset", "-q", "--hard", "origin/main")
-        tarama = calistir(str(Path(sys.executable).with_name("python.exe")), "tara.py", "--yerel").stdout.strip()
+        tarama = calistir(str(Path(sys.executable).with_name("python.exe")), "-I", str(KOD / "tara.py"),
+                         "--yerel", "--klasor", str(DEPO)).stdout.strip()
         calistir("git", "add", "yerel.json")
         if calistir("git", "diff", "--cached", "--quiet", zorunlu=False).returncode == 0:
             return tarama + "\ngönderilecek değişiklik yok"

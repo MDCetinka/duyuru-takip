@@ -4,6 +4,7 @@ Yalnızca Python standart kütüphanesini kullanır.
   python tara.py            tarar, kaydeder, bildirir
   python tara.py --dene     tarar ve özet yazar; kaydetmez, bildirmez
   python tara.py --yerel    yalnızca "yerel" siteleri tarar, sonucu yerel.json dosyasına yazar
+  --klasor YOL              kaynaklar.json ve yerel.json bu klasörde aranır
 """
 import concurrent.futures as cf
 import datetime as dt
@@ -21,6 +22,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 KOK = Path(__file__).resolve().parent
+if "--klasor" in sys.argv:
+    KOK = Path(sys.argv[sys.argv.index("--klasor") + 1]).resolve()
 KAYNAKLAR = KOK / "kaynaklar.json"
 VERI = KOK / "docs" / "veriler.json"
 YEREL = KOK / "yerel.json"
@@ -64,6 +67,8 @@ class Linkler(HTMLParser):
 
 
 def indir(url):
+    if not url.startswith("https://"):   # file:// gibi adreslerle yerel dosya okunmasın
+        raise RuntimeError("yalnızca https:// adresleri taranır")
     istek = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "tr"})
     for deneme in range(3):
         try:

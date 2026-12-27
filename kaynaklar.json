@@ -3,7 +3,7 @@
   "haric_kelimeler": ["ihale", "zeyilname", "nufus mudurluk", "cevap kagi", "sonuc", "bakim calismasi", "sinava giris belge", "hak kazan"],
   "kaynaklar": [
     {"ad": "ÖSYM", "kategori": "Sınav", "url": "https://www.osym.gov.tr/", "link_deseni": "^https://www\\.osym\\.gov\\.tr/[^/?#]*-[^/?#]*$", "haric_link": "dilekce|sifre|onceki-baskan|sinavlar-tarihi|50-yil|faaliyet|eski-takvim"},
-    {"ad": "YÖK", "kategori": "Akademik", "url": "https://www.yok.gov.tr/tr/announcements", "link_deseni": "/tr/announcements/."},
+    {"ad": "YÖK", "kategori": "Akademik", "url": "https://www.yok.gov.tr/tr/announcements", "link_deseni": "/tr/announcements/.", "yerel": true},
     {"ad": "Vakıf üniversiteleri (memurlar.net)", "kategori": "Akademik", "url": "https://www.memurlar.net/ilankategori/akademik-ilanlar-vakif", "link_deseni": "/ilan/\\d+/", "basla": "id=\"list-title\"", "bitir": "Son Dakika", "hepsi": true, "yerel": true},
     {"ad": "TÜBİTAK", "kategori": "Burs", "url": "https://tubitak.gov.tr/tr/duyuru", "link_deseni": "/tr/duyuru/."},
     {"ad": "Türkiye Bursları", "kategori": "Burs", "url": "https://www.turkiyeburslari.gov.tr/", "link_deseni": "/duyurular/."},

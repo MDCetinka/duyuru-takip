@@ -66,6 +66,10 @@ class T(unittest.TestCase):
             tara.yerel_tara([K], "2026-12-27T12:00:00+00:00"); self.assertEqual(ilk, tara.YEREL.read_bytes())
             tara.yerel_tara([K], "2026-12-28T12:00:00+00:00"); self.assertNotEqual(ilk, tara.YEREL.read_bytes())
 
+    def test_yalniz_https(self):
+        for u in ("file:///C:/Windows/win.ini", "http://x.tr/"):
+            with self.assertRaises(RuntimeError): tara.indir(u)
+
     def test_bos_sayfa_hata(self):
         with self.assertRaises(ValueError): tara.ayikla("<html></html>", K)
 
