@@ -3,6 +3,7 @@
 Yalnızca Python standart kütüphanesini kullanır.
   python tara.py            tarar, kaydeder, bildirir
   python tara.py --dene     tarar ve özet yazar; kaydetmez, bildirmez
+  python tara.py --yerel    yalnızca "yerel" siteleri tarar, sonucu yerel.json dosyasına yazar
 """
 import concurrent.futures as cf
 import datetime as dt
@@ -22,9 +23,12 @@ from pathlib import Path
 KOK = Path(__file__).resolve().parent
 KAYNAKLAR = KOK / "kaynaklar.json"
 VERI = KOK / "docs" / "veriler.json"
+YEREL = KOK / "yerel.json"
 UA = "Mozilla/5.0 (compatible; DuyuruTakip/1.0)"
 EN_FAZLA = 2000          # saklanan duyuru sayısı
 HATA_ESIGI = 6           # art arda bu kadar başarısız taramada bir kez uyar
+YEREL_TAZELEME = 20       # değişiklik olmasa da bu kadar saatte bir yerel.json yenilenir
+YEREL_BAYAT = 72          # bu kadar saat haber gelmezse uyar
 MESAJ_SINIRI = 3800      # Telegram sınırı 4096
 AKADEMIK = re.compile(r"\b(ogretim (uye|eleman|gorevli)|arastirma gorevli)")
 TARIH_ONEKI = re.compile(r"^(\d{1,2} \w{3,} \d{4} \d{2}:\d{2}|\d{2}\.\d{2}\.\d{4}) (?!tarih)", re.I)
@@ -110,7 +114,8 @@ def ayikla(sayfa, k):
         if kimlik not in bulunan:
             m = SON_BASVURU.search(" ".join(sonrasi.split()))
             bulunan[kimlik] = {"id": kimlik, "kaynak": k["ad"], "kategori": "Akademik" if k.get("akademik_ayir") and AKADEMIK.search(sade(baslik)) else k["kategori"],
-                               "baslik": baslik[:300], "url": url,
+                               "baslik": baslik[:300],
+                               "url": k["url"] if k.get("liste_linki") else url,
                                "son_basvuru": m.group(1) if m else None}
     if not bulunan:
         raise ValueError("hiç duyuru bulunamadı, sayfa yapısı değişmiş olabilir")
@@ -208,6 +213,57 @@ def bildir(veri, gonder):
             yaz(veri)
 
 
+def getir(k):
+    hata = ""
+    for _ in range(4):
+        try:
+            return ayikla(indir(k["url"]), k), None
+        except ValueError as e:  # ÖSYM bazen duyurular yerine tanıtım sayfası gösteriyor
+            hata = str(e)
+            time.sleep(4)
+        except Exception as e:  # bir sitenin bozulması diğerlerini durdurmasın
+            return None, f"{type(e).__name__}: {e}"[:200]
+    return None, hata[:200]
+
+
+def saat_farki(eski, yeni):
+    return (dt.datetime.fromisoformat(yeni) - dt.datetime.fromisoformat(eski)).total_seconds() / 3600
+
+
+def yerel_oku():
+    return json.loads(YEREL.read_text(encoding="utf-8")) if YEREL.exists() else {}
+
+
+def yerel_getir(k, kayitlar, simdi):
+    """Bilgisayardan gelen son sonucu, uzaktan taranmış gibi döndürür."""
+    kayit = kayitlar.get(k["ad"])
+    if not kayit:
+        return None, "Bilgisayardan henüz tarama gelmedi"
+    if saat_farki(kayit["zaman"], simdi) > YEREL_BAYAT:
+        return None, f"Bilgisayardan {YEREL_BAYAT // 24} gündür tarama gelmedi"
+    return kayit["duyurular"], None
+
+
+def yerel_tara(kaynaklar, simdi):
+    """Liste değişmediyse dosyaya dokunmaz; böylece gereksiz gönderim yapılmaz."""
+    kayitlar, basarili = yerel_oku(), 0
+    for k in kaynaklar:
+        bulunan, hata = getir(k)
+        if hata:
+            print(f"HATA  {k['ad']}: {hata}")
+            continue
+        basarili += 1
+        eski = kayitlar.get(k["ad"])
+        degisti = not eski or eski["duyurular"].keys() != bulunan.keys()
+        if degisti or saat_farki(eski["zaman"], simdi) > YEREL_TAZELEME:
+            kayitlar[k["ad"]] = {"zaman": simdi, "duyurular": bulunan}
+        print(f"tamam {k['ad']}: {len(bulunan)} duyuru, {'değişti' if degisti else 'aynı'}")
+    adlar = {k["ad"] for k in kaynaklar}
+    kayitlar = {a: s for a, s in kayitlar.items() if a in adlar}
+    YEREL.write_text(json.dumps(kayitlar, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
+    return 0 if basarili or not kaynaklar else 1
+
+
 def main():
     dene = "--dene" in sys.argv
     ayar = json.loads(KAYNAKLAR.read_text(encoding="utf-8"))
@@ -215,30 +271,24 @@ def main():
     veri, simdi = oku(), dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     sayfadakiler, basarili = set(), 0
 
-    def getir(k):
-        for deneme in range(4):
-            try:
-                return ayikla(indir(k["url"]), k), None
-            except ValueError as e:  # ÖSYM bazen duyurular yerine tanıtım sayfası gösteriyor
-                hata = str(e)
-                time.sleep(4)
-            except Exception as e:  # bir sitenin bozulması diğerlerini durdurmasın
-                return None, f"{type(e).__name__}: {e}"[:200]
-        return None, hata[:200]
+    if "--yerel" in sys.argv:
+        return yerel_tara([k for k in ayar["kaynaklar"] if k.get("yerel")], simdi)
+    kayitlar = yerel_oku()
 
     with cf.ThreadPoolExecutor(5) as havuz:
-        sonuclar = list(havuz.map(getir, ayar["kaynaklar"]))
+        sonuclar = list(havuz.map(
+            lambda k: yerel_getir(k, kayitlar, simdi) if k.get("yerel") else getir(k), ayar["kaynaklar"]))
     for k, (bulunan, hata) in zip(ayar["kaynaklar"], sonuclar):
         eski = veri["kaynaklar"].get(k["ad"], {})
         if hata:
             print(f"HATA  {k['ad']}: {hata}")
             veri["kaynaklar"][k["ad"]] = {**eski, "url": k["url"], "hata": hata,
-                                          "hata_sayisi": eski.get("hata_sayisi", 0) + 1}
+                                          "hata_sayisi": HATA_ESIGI if "gündür" in hata else eski.get("hata_sayisi", 0) + 1}
             continue
         basarili += 1
         sayfadakiler |= bulunan.keys()
         yeni = birlestir(veri, k, bulunan, ayar, simdi)
-        veri["kaynaklar"][k["ad"]] = {"url": k["url"], "son_basari": simdi, "hata": None, "hata_sayisi": 0}
+        veri["kaynaklar"][k["ad"]] = {"url": k["url"], "son_basari": kayitlar[k["ad"]]["zaman"] if k.get("yerel") else simdi, "hata": None, "hata_sayisi": 0}
         print(f"tamam {k['ad']}: {len(bulunan)} duyuru, {yeni} yeni")
     # Listeden çıkarılan kaynakların durum satırını kaldır; duyuruları arşivde kalır.
     adlar = {k["ad"] for k in ayar["kaynaklar"]}

@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [kaynaklar.json, tara.py]
+    paths: [kaynaklar.json, tara.py, yerel.json]
 permissions:
   contents: write
 concurrency:

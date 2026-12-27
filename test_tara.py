@@ -51,6 +51,21 @@ class T(unittest.TestCase):
             tara.bildir(v, g.append); tara.bildir(v, g.append)
         self.assertEqual(len(g), 1)
 
+    def test_yerel(self):
+        k = {**K, "yerel": True}; b = tara.ayikla(sayfa((1, "Yeni burs başvurusu")), k)
+        z = "2026-12-27T10:00:00+00:00"; kayit = {"X": {"zaman": z, "duyurular": b}}
+        self.assertEqual(tara.yerel_getir(k, kayit, "2026-12-28T10:00:00+00:00"), (b, None))
+        self.assertIn("gündür", tara.yerel_getir(k, kayit, "2026-12-31T10:00:00+00:00")[1])
+        self.assertTrue(tara.yerel_getir(k, {}, z)[1])
+
+    def test_yerel_degismeyen_liste_yazilmaz(self):
+        import tempfile, pathlib
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(tara, "YEREL", pathlib.Path(t) / "y.json"), \
+             mock.patch.object(tara, "indir", return_value=sayfa((1, "Yeni burs başvurusu"))):
+            tara.yerel_tara([K], "2026-12-27T10:00:00+00:00"); ilk = tara.YEREL.read_bytes()
+            tara.yerel_tara([K], "2026-12-27T12:00:00+00:00"); self.assertEqual(ilk, tara.YEREL.read_bytes())
+            tara.yerel_tara([K], "2026-12-28T12:00:00+00:00"); self.assertNotEqual(ilk, tara.YEREL.read_bytes())
+
     def test_bos_sayfa_hata(self):
         with self.assertRaises(ValueError): tara.ayikla("<html></html>", K)
 

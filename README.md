@@ -8,6 +8,8 @@ Seçilen siteleri her gün 07:17 ile 23:17 arasında 2 saatte bir tarar. İlgili
 - `ad`, `kategori`, `url`: görünen ad, kategori ve duyuru listesinin adresi
 - `link_deseni`: duyuru linklerinde ortak olan kısım (düzenli ifade), örneğin `/duyuru/`
 - `kapali: true`: site geçici olarak taranmaz. JSON dosyasında `//` ile yorum satırı kullanılamaz
+- `yerel: true`: site GitHub'dan okunamadığı için evdeki bilgisayardan taranır (`yerel_gorev.py`, Windows Görev Zamanlayıcı)
+- `liste_linki: true`: ilan linkleri doğrudan açılmayan sitelerde duyuru, sitenin liste sayfasına bağlanır
 - `hepsi: true`: kelime filtresi uygulanmaz, her yeni duyuru bildirilir
 
 Yeni sitenin ilk taramasındaki duyurular bildirilmez, yalnızca sayfada görünür. Denemek için: `python tara.py --dene`
