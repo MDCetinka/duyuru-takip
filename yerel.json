@@ -1,7 +1,15 @@
 {
  "Vakıf üniversiteleri (memurlar.net)": {
-  "zaman": "2026-12-27T19:49:28+00:00",
+  "zaman": "2026-12-30T10:31:52+00:00",
   "duyurular": {
+   "34f62b45db6cc30a": {
+    "id": "34f62b45db6cc30a",
+    "kaynak": "Vakıf üniversiteleri (memurlar.net)",
+    "kategori": "Akademik",
+    "baslik": "Sabancı Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+    "url": "https://www.memurlar.net/ilan/87389/sabanci-universitesi-4-akademik-personel-alacak.html",
+    "son_basvuru": "11 Ocak 2027"
+   },
    "704d911fba599aa3": {
     "id": "704d911fba599aa3",
     "kaynak": "Vakıf üniversiteleri (memurlar.net)",
@@ -185,20 +193,132 @@
     "baslik": "Mudanya Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
     "url": "https://www.memurlar.net/ilan/87212/mudanya-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
     "son_basvuru": "25 Aralık 2026"
-   },
-   "279dd2c655bd87e8": {
-    "id": "279dd2c655bd87e8",
-    "kaynak": "Vakıf üniversiteleri (memurlar.net)",
-    "kategori": "Akademik",
-    "baslik": "Alanya Alaaddin Keykubat Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
-    "url": "https://www.memurlar.net/ilan/87204/alanya-alaaddin-keykubat-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
-    "son_basvuru": "24 Aralık 2026"
    }
   }
  },
  "Kamu İlan (resmî)": {
-  "zaman": "2026-12-27T19:49:28+00:00",
+  "zaman": "2026-12-30T10:31:52+00:00",
   "duyurular": {
+   "54b05e76ffe0a678": {
+    "id": "54b05e76ffe0a678",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "TİCARET BAKANLIĞI 245 PERSONEL ALACAK 11 Ocak - 22 Ocak",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "e7d306faa6d38d38": {
+    "id": "e7d306faa6d38d38",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "TÜRK PATENT VE MARKA KURUMU 18 SINAİ MÜLKİYET UZMAN YARDIMCISI ALACAK 31 Aralık - 30 Ocak",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "a357f6efd35dc160": {
+    "id": "a357f6efd35dc160",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "MALATYA TURGUT ÖZAL ÜNİVERSİTESİ 3 SÖZLEŞMELİ PERSONEL ALACAK 30 Aralık - 13 Ocak",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "ce35934d07e34fcb": {
+    "id": "ce35934d07e34fcb",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "SAĞLIK BAKANLIĞI 29061 SÖZLEŞMELİ PERSONEL ALACAK 30 Aralık - 7 Ocak",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "d3009682b60a9913": {
+    "id": "d3009682b60a9913",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "MİLLİ SAVUNMA BAKANLIĞI MİLLÎ SAVUNMA BAKANLIĞI, GENELKURMAY BAŞKANLIĞI VE KUVVET KOMUTANLIKLARINA UZMAN YARDIMCISI TEMİNİ 30 Aralık - 1 Şubat",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "d2d5244c0ee16b60": {
+    "id": "d2d5244c0ee16b60",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "HAZİNE VE MALİYE BAKANLIĞI 74 HAZİNE VE MALİYE UZMAN YARDIMCISI ALACAK 11 Ocak - 22 Ocak",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "5871559fcbe0a941": {
+    "id": "5871559fcbe0a941",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ 1 SÖZLEŞMELİ PERSONEL ALACAK 29 Aralık - 12 Ocak",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "34c81017ed8b4310": {
+    "id": "34c81017ed8b4310",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ 9 SüREKLİ İŞÇİ ALACAK 28 Aralık - 4 Ocak",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "66e1d75e7de7e1df": {
+    "id": "66e1d75e7de7e1df",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ 50 ENGELLİ VE ESKİ HÜKÜMLÜ SÜREKLİ İŞÇİ ALACAK 28 Aralık - 4 Ocak",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "de6c01961ddc285a": {
+    "id": "de6c01961ddc285a",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ 200 SüREKLİ İŞÇİ ALACAK 28 Aralık - 4 Ocak",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "74e4f772a77e0dda": {
+    "id": "74e4f772a77e0dda",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "STRATEJİ VE BÜTÇE BAŞKANLIĞI 38 STRATEJİ VE BÜTÇE UZMAN YARDIMCISI ALACAK 28 Aralık - 11 Ocak",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "8ca29f9ba16b310b": {
+    "id": "8ca29f9ba16b310b",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "HAKKARİ ÜNİVERSİTESİ 1 SÖZLEŞMELİ PERSONEL ALACAK 28 Aralık - 11 Ocak",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "61e7d649df59e261": {
+    "id": "61e7d649df59e261",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ 48 SüREKLİ İŞÇİ ALACAK 28 Aralık - 4 Ocak",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "d960898c81ee54b7": {
+    "id": "d960898c81ee54b7",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "GEBZE TEKNİK ÜNİVERSİTESİ 6 SÖZLEŞMELİ PERSONEL ALACAK 28 Aralık - 13 Ocak",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "72589734f8852f69": {
+    "id": "72589734f8852f69",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "UŞAK ÜNİVERSİTESİ 15 SÖZLEŞMELİ PERSONEL ALACAK 28 Aralık - 11 Ocak",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
    "8134100e6e2576d4": {
     "id": "8134100e6e2576d4",
     "kaynak": "Kamu İlan (resmî)",
@@ -287,14 +407,6 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
-   "f13e4d45ac46b4ac": {
-    "id": "f13e4d45ac46b4ac",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "SAĞLIK BAKANLIĞI 8939 SüREKLİ İŞÇİ ALACAK 22 Aralık - 28 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
    "55ad7aaa0a841e54": {
     "id": "55ad7aaa0a841e54",
     "kaynak": "Kamu İlan (resmî)",
@@ -335,22 +447,6 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
-   "8f07ecfda2da7745": {
-    "id": "8f07ecfda2da7745",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "EMNİYET GENEL MÜDÜRLÜĞÜ 75 KOMİSER YARDIMCISI ALACAK 23 Aralık - 28 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "9d299f61164971c3": {
-    "id": "9d299f61164971c3",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "TARIM VE ORMAN BAKANLIĞI 2 SÖZLEŞMELİ GEMİ ADAMI ALACAK 21 Aralık - 27 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
    "69b223201c586348": {
     "id": "69b223201c586348",
     "kaynak": "Kamu İlan (resmî)",
@@ -375,99 +471,11 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
-   "40c6e43522766cb0": {
-    "id": "40c6e43522766cb0",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ 8 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK 17 Aralık - 27 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "4e67d90f56635749": {
-    "id": "4e67d90f56635749",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "DİYANET İŞLERİ BAŞKANLIĞI 10 DİYANET İŞLERİ UZMAN YARDIMCISI ALACAK 18 Aralık - 28 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "b5097393485bb21d": {
-    "id": "b5097393485bb21d",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "DİYANET İŞLERİ BAŞKANLIĞI 7 DİN İŞLERİ YÜKSEK KURULU UZMAN YARDIMCISI ALACAK 18 Aralık - 28 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "763e8510d836ec62": {
-    "id": "763e8510d836ec62",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "DİYANET İŞLERİ BAŞKANLIĞI 3 MUHASEBECİ ALACAK 18 Aralık - 28 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "d3e8c52d2c447ac1": {
-    "id": "d3e8c52d2c447ac1",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "ADALET BAKANLIĞI 18 SÖZLEŞMELİ MÜHENDİS ALINACAKTIR. 15 Aralık - 29 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "2842fb6c9e183224": {
-    "id": "2842fb6c9e183224",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "ADALET BAKANLIĞI 22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALINACAKTIR. 15 Aralık - 29 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
    "3f9f6dff9d1aa428": {
     "id": "3f9f6dff9d1aa428",
     "kaynak": "Kamu İlan (resmî)",
     "kategori": "Kamu personeli",
     "baslik": "HACETTEPE ÜNİVERSİTESİ 3 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK 15 Aralık - 30 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "8e8af50596090ab4": {
-    "id": "8e8af50596090ab4",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "MARDİN ARTUKLU ÜNİVERSİTESİ 2 SÖZLEŞMELİ PERSONEL ALACAK 15 Aralık - 29 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "cb7e5b92f49444af": {
-    "id": "cb7e5b92f49444af",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "ATATÜRK ÜNİVERSİTESİ 5 SÖZLEŞMELİ PERSONEL ALACAK 14 Aralık - 28 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "864cb1dd858ff736": {
-    "id": "864cb1dd858ff736",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "GAZİ ÜNİVERSİTESİ 20 SÖZLEŞMELİ PERSONEL ALACAK 14 Aralık - 29 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "bb1e57e2cf3d60bd": {
-    "id": "bb1e57e2cf3d60bd",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "ORMAN GENEL MÜDÜRLÜĞÜ 76 SÖZLEŞMELİ PERSONEL ALACAK 14 Aralık - 28 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "f32bfd195c507aff": {
-    "id": "f32bfd195c507aff",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "MİLLİ SAVUNMA BAKANLIĞI HAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL MEZUNLARINDAN 2026 YILI PİLOT SINIFI MUVAZZAF SUBAY ADAYI TEMİNİ 14 Aralık - 28 Aralık",
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
@@ -487,35 +495,11 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
-   "620dd551610005e4": {
-    "id": "620dd551610005e4",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "BURSA TEKNİK ÜNİVERSİTESİ 2 SÖZLEŞMELİ DESTEK PERSONELİ ALACAK 10 Aralık - 28 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
    "5841ddfc98b87f7c": {
     "id": "5841ddfc98b87f7c",
     "kaynak": "Kamu İlan (resmî)",
     "kategori": "Kamu personeli",
     "baslik": "NÜKLEER DÜZENLEME KURUMU 7 VERİ HAZIRLAMA VE KONTROL İŞLETMENİ ALACAK 21 Aralık - 31 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "85ff752f69d5409b": {
-    "id": "85ff752f69d5409b",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "MİLLİ SAVUNMA BAKANLIĞI KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ 9 Aralık - 29 Aralık",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "a3ed5968a89716dc": {
-    "id": "a3ed5968a89716dc",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "MİLLİ SAVUNMA BAKANLIĞI KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ 9 Aralık - 29 Aralık",
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
@@ -575,6 +559,878 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
+   "9471736519097447": {
+    "id": "9471736519097447",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "BOLU ABANT İZZET BAYSAL ÜNİVERSİTESİ 35 ALACAK ( 30 Aralık - 14 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "008d462969fd7894": {
+    "id": "008d462969fd7894",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "AFYON KOCATEPE ÜNİVERSİTESİ 41 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "0d36f7568748d1a8": {
+    "id": "0d36f7568748d1a8",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "AFYON KOCATEPE ÜNİVERSİTESİ 12 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "519f0b3a8b51b8e5": {
+    "id": "519f0b3a8b51b8e5",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ 3 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "43f743b08be1c69f": {
+    "id": "43f743b08be1c69f",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ 39 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "13c809b98ecf5282": {
+    "id": "13c809b98ecf5282",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ANADOLU ÜNİVERSİTESİ 12 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "ea161ddf612d01ae": {
+    "id": "ea161ddf612d01ae",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ANADOLU ÜNİVERSİTESİ 10 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "df7e5ccb67449ac3": {
+    "id": "df7e5ccb67449ac3",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "ARDAHAN ÜNİVERSİTESİ 22 ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "03162219c9f43d26": {
+    "id": "03162219c9f43d26",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ARDAHAN ÜNİVERSİTESİ 10 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "894582be6dc58084": {
+    "id": "894582be6dc58084",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ARTVİN ÇORUH ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "f7096dd3ec669b9a": {
+    "id": "f7096dd3ec669b9a",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ARTVİN ÇORUH ÜNİVERSİTESİ 13 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "3908350ae3f32f86": {
+    "id": "3908350ae3f32f86",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "BAYBURT ÜNİVERSİTESİ 24 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "818b89f778e4566c": {
+    "id": "818b89f778e4566c",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "BAYBURT ÜNİVERSİTESİ 6 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "0d6ff3a8ad2340ef": {
+    "id": "0d6ff3a8ad2340ef",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ 5 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "64507bd5b378ddce": {
+    "id": "64507bd5b378ddce",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "BOĞAZİÇİ ÜNİVERSİTESİ 5 ÖĞRETİM GÖREVLİSİ ALACAK ( 30 Aralık - 20 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "5d9f37e0e00c9eb9": {
+    "id": "5d9f37e0e00c9eb9",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "DÜZCE ÜNİVERSİTESİ 10 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "4a9d7ad0589e446c": {
+    "id": "4a9d7ad0589e446c",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ 69 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 20 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "598770ce943cf06e": {
+    "id": "598770ce943cf06e",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ESKİŞEHİR OSMANGAZİ ÜNİVERSİTESİ 80 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "a6b01bc61d0b661b": {
+    "id": "a6b01bc61d0b661b",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "FIRAT ÜNİVERSİTESİ 55 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "e802707343d8d9e6": {
+    "id": "e802707343d8d9e6",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "GİRESUN ÜNİVERSİTESİ 9 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 15 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "79a7eb73c916a464": {
+    "id": "79a7eb73c916a464",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "GÜMÜŞHANE ÜNİVERSİTESİ GÜMÜŞHANE ÜNİVERSİTESİ 7 ADET ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 14 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "d92fe7ed373768c3": {
+    "id": "d92fe7ed373768c3",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "GÜMÜŞHANE ÜNİVERSİTESİ GÜMÜŞHANE ÜNİVERSİTESİ 37 ADET ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 14 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "23d4a588754e4110": {
+    "id": "23d4a588754e4110",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "HARRAN ÜNİVERSİTESİ 15 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "df96a0dfdcb260d5": {
+    "id": "df96a0dfdcb260d5",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "HARRAN ÜNİVERSİTESİ 46 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "130753554f0b6298": {
+    "id": "130753554f0b6298",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "HACETTEPE ÜNİVERSİTESİ 42 ÖĞRETİM ELEMANI ALACAK ( 31 Aralık - 15 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "c9c3452795283567": {
+    "id": "c9c3452795283567",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "HACETTEPE ÜNİVERSİTESİ 111 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 15 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "32a3a544b9af1fd1": {
+    "id": "32a3a544b9af1fd1",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "KARABÜK ÜNİVERSİTESİ 10 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 14 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "c660975a8b44b602": {
+    "id": "c660975a8b44b602",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "KARABÜK ÜNİVERSİTESİ 53 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 22 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "4bbedd69a2083028": {
+    "id": "4bbedd69a2083028",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "KIRIKKALE ÜNİVERSİTESİ 26 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "3cda7c6ba5a44bb9": {
+    "id": "3cda7c6ba5a44bb9",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "KIRIKKALE ÜNİVERSİTESİ 1 ÖĞRETİM GÖREVLİSİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "03ea1ed22a5f5c58": {
+    "id": "03ea1ed22a5f5c58",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "KIRIKKALE ÜNİVERSİTESİ 6 ARAŞTIRMA GÖREVLİSİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "0c6bdff1868c156a": {
+    "id": "0c6bdff1868c156a",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ 8 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 15 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "466d1288f8c39b6d": {
+    "id": "466d1288f8c39b6d",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ 2 ÖNCELİKLİ ALAN ARAŞTIRMA GÖREVLİSİ ALACAK ( 30 Aralık - 15 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "38f55fdf1619031a": {
+    "id": "38f55fdf1619031a",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "MUĞLA SITKI KOÇMAN ÜNİVERSİTESİ 78 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "d54a7fefc40acfb9": {
+    "id": "d54a7fefc40acfb9",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "HATAY MUSTAFA KEMAL ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "94a3147597e06438": {
+    "id": "94a3147597e06438",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "HATAY MUSTAFA KEMAL ÜNİVERSİTESİ 17 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "10718c354f143b22": {
+    "id": "10718c354f143b22",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ REKTÖRLÜĞÜ AKADEMİK PERSONEL ALIM İLANI İPTAL METNİ ( 30 Aralık - 30 Aralık)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "54ba07154297e048": {
+    "id": "54ba07154297e048",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ONDOKUZ MAYIS ÜNİVERSİTESİ 26 DOKTOR ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "28757ae4c24bd908": {
+    "id": "28757ae4c24bd908",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ONDOKUZ MAYIS ÜNİVERSİTESİ 40 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "6ad9a6e1555ef582": {
+    "id": "6ad9a6e1555ef582",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ONDOKUZ MAYIS ÜNİVERSİTESİ 8 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "ad7a0a3533635009": {
+    "id": "ad7a0a3533635009",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 17 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "d9795b6efa43e6df": {
+    "id": "d9795b6efa43e6df",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 13 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "ddb18cccdc687a0d": {
+    "id": "ddb18cccdc687a0d",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "OSMANİYE KORKUT ATA ÜNİVERSİTESİ 34 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 15 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "d52715475834801b": {
+    "id": "d52715475834801b",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "OSMANİYE KORKUT ATA ÜNİVERSİTESİ 1 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 15 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "f2abe6b9ea0a1459": {
+    "id": "f2abe6b9ea0a1459",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "SELÇUK ÜNİVERSİTESİ 16 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "e7ffcf70a2c15eb4": {
+    "id": "e7ffcf70a2c15eb4",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "SELÇUK ÜNİVERSİTESİ 56 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "5b70ffc2bd3c1012": {
+    "id": "5b70ffc2bd3c1012",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ 53 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 14 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "e2c51f265b095bf1": {
+    "id": "e2c51f265b095bf1",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ 5 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 14 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "25eec5931ab6c211": {
+    "id": "25eec5931ab6c211",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "UŞAK ÜNİVERSİTESİ 43 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 15 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "d71cef04cc021117": {
+    "id": "d71cef04cc021117",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "YILDIZ TEKNİK ÜNİVERSİTESİ 14 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "53062842689450bf": {
+    "id": "53062842689450bf",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ABDULLAH GÜL ÜNİVERSİTESİ 11 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "1c43cb18b362d032": {
+    "id": "1c43cb18b362d032",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ERZURUM TEKNİK ÜNİVERSİTESİ 10 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "523f0ef443bd992e": {
+    "id": "523f0ef443bd992e",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "TÜRK-ALMAN ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "1a34d110e50003ad": {
+    "id": "1a34d110e50003ad",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "TÜRK-ALMAN ÜNİVERSİTESİ 17 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "83214594e21d4155": {
+    "id": "83214594e21d4155",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "MUCUR BELEDİYE BAŞKANLIĞI 1 MEMUR ALACAK ( 17 Şubat - 19 Şubat)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "fc2aa3d655fc890e": {
+    "id": "fc2aa3d655fc890e",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 20 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "898827f907453bc6": {
+    "id": "898827f907453bc6",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 18 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "a065e4da2ae9bec0": {
+    "id": "a065e4da2ae9bec0",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 5 ALACAK ( 30 Aralık - 18 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "e5afcdf6b8a721b3": {
+    "id": "e5afcdf6b8a721b3",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "İSKENDERUN TEKNİK ÜNİVERSİTESİ 17 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "52907328d09e5c17": {
+    "id": "52907328d09e5c17",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "İSKENDERUN TEKNİK ÜNİVERSİTESİ 5 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "5f068d3e179cf224": {
+    "id": "5f068d3e179cf224",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 6 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "5863e2ebd36b9887": {
+    "id": "5863e2ebd36b9887",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 13 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 20 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "f7a561433c86be31": {
+    "id": "f7a561433c86be31",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 27 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "a7d51cca092c5427": {
+    "id": "a7d51cca092c5427",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ 5 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "0658a9cfa290fccf": {
+    "id": "0658a9cfa290fccf",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ ÖĞRETİM ÜYESİ ve ÖĞRETİM ELEMANI ALIMI İLANI ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "aee750ec82ce0b19": {
+    "id": "aee750ec82ce0b19",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ 8 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "d1abd4bababdb8d0": {
+    "id": "d1abd4bababdb8d0",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ 5 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "fff8762f18062e00": {
+    "id": "fff8762f18062e00",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "KONYA TEKNİK ÜNİVERSİTESİ 6 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "c69b25403d17c4f8": {
+    "id": "c69b25403d17c4f8",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ 5 ÖĞRETİM GÖREVLİSİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "22a1fd0ad3cd9780": {
+    "id": "22a1fd0ad3cd9780",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ 21 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "afddf01656b72973": {
+    "id": "afddf01656b72973",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ 11 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "b88ece0bf7d653f5": {
+    "id": "b88ece0bf7d653f5",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "SAKARYA UYGULAMALI BİLİMLER ÜNİVERSİTESİ 18 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "ed9ba4a9fc74de4b": {
+    "id": "ed9ba4a9fc74de4b",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "SAKARYA UYGULAMALI BİLİMLER ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "4da4b43e5d661781": {
+    "id": "4da4b43e5d661781",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "TARSUS ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 15 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "90a50a468d919048": {
+    "id": "90a50a468d919048",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ 9 ADET ÖĞRETİM ÜYESİ ALIMI ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "424350a757b34bf0": {
+    "id": "424350a757b34bf0",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ 3 ADET ÖĞRETİM ELEMANI ALIMI ( 30 Aralık - 14 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "8211cf4390f789d1": {
+    "id": "8211cf4390f789d1",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "23db59d5ed8524fd": {
+    "id": "23db59d5ed8524fd",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ 20 ÖĞRETİM ÜYESİ ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "93702c1ef29db7a8": {
+    "id": "93702c1ef29db7a8",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "MİLLİ SAVUNMA ÜNİVERSİTESİ 9 ÖĞRETİM ELEMANI ALACAK ( 30 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "267f638b16c73718": {
+    "id": "267f638b16c73718",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ 21 ÖĞRETİM ÜYESİ ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "286dce8eca6473ed": {
+    "id": "286dce8eca6473ed",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 9 ÖĞRETİM ÜYESİ ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "389889bffec954b5": {
+    "id": "389889bffec954b5",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 5 ADET ÖĞRETİM ELEMANI ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "f4aafdc0534e9b56": {
+    "id": "f4aafdc0534e9b56",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "BÜNYAN BELEDİYE BAŞKANLIĞI 2 MEMUR ALACAK ( 8 Şubat - 10 Şubat)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "22b19244ed60125d": {
+    "id": "22b19244ed60125d",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ ÖĞRETİM ÜYESİ ALIMI İPTAL İLANI ( 29 Aralık - 6 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "aa6500f4d3329331": {
+    "id": "aa6500f4d3329331",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ 107 ÖĞRETİM ÜYESİ ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "53f27c1db5c4ddd3": {
+    "id": "53f27c1db5c4ddd3",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ 10 ÖĞRETİM ELEMANI ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "2f1b588b1fc5a880": {
+    "id": "2f1b588b1fc5a880",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "TRAKYA ÜNİVERSİTESİ 59 ÖĞRETİM ÜYESİ ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "24229e8a631f0b53": {
+    "id": "24229e8a631f0b53",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "TRAKYA ÜNİVERSİTESİ 6 ÖĞRETİM ELEMANI ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "5b6df202a62b43b2": {
+    "id": "5b6df202a62b43b2",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ 34 ÖĞRETİM ÜYESİ ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "79e75137587ff111": {
+    "id": "79e75137587ff111",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "714f418d016390d2": {
+    "id": "714f418d016390d2",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "MUŞ ALPARSLAN ÜNİVERSİTESİ 57 ÖĞRETİM ELEMANI ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "d667b4893cd139a4": {
+    "id": "d667b4893cd139a4",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "MUŞ ALPARSLAN ÜNİVERSİTESİ DÜZELTME İLANI ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "d91a5e15290add6d": {
+    "id": "d91a5e15290add6d",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ 46 ÖĞRETİM ÜYESİ ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "a4b7bfeb0de99162": {
+    "id": "a4b7bfeb0de99162",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "İSTANBUL ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "8b932e7b63269786": {
+    "id": "8b932e7b63269786",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "İSTANBUL ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "cd24ff96f15032c1": {
+    "id": "cd24ff96f15032c1",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "GEBZE TEKNİK ÜNİVERSİTESİ İ(28.12.2026 TARİH VE 33474 SAYILI RESMİ GAZETEDE YAYIMLANAN İLANDA DÜZELTME İLANI ( 29 Aralık - 20 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "644baedc0dd984f1": {
+    "id": "644baedc0dd984f1",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "BOĞAZİÇİ ÜNİVERSİTESİ 12 ÖĞRETİM ÜYESİ ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "2e399b65127685f0": {
+    "id": "2e399b65127685f0",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "EGE ÜNİVERSİTESİ 77 ÖĞRETİM ÜYESİ ALACAK ( 29 Aralık - 17 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "148c9f430c830604": {
+    "id": "148c9f430c830604",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "EGE ÜNİVERSİTESİ 4 ÖĞRETİM ELEMANI ALACAK ( 29 Aralık - 13 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "5b04fcfe7111cf67": {
+    "id": "5b04fcfe7111cf67",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ 18 ÖĞRETİM ÜYESİ ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "0ea56f1a6b8a927e": {
+    "id": "0ea56f1a6b8a927e",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "AKDENİZ ÜNİVERSİTESİ 23 ÖĞRETİM ÜYESİ ALACAK ( 29 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "897adec803795e29": {
+    "id": "897adec803795e29",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "AKSARAY ÜNİVERSİTESİ 25 ÖĞRETİM ÜYESİ ALACAK ( 29 Aralık - 14 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "c19ca5bd1dbb5f86": {
+    "id": "c19ca5bd1dbb5f86",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "GEBZE TEKNİK ÜNİVERSİTESİ 5 ADET ÖĞRETİM ÜYESİ ALACAK ( 28 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "fcaceb2a2496119c": {
+    "id": "fcaceb2a2496119c",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "GEBZE TEKNİK ÜNİVERSİTESİ 8 ADET ÖĞRETİM ELEMANI ALACAK ( 28 Aralık - 12 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "cb010b2f71c2f6ad": {
+    "id": "cb010b2f71c2f6ad",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "MERSİN ÜNİVERSİTESİ 3 ÖĞRETİM ÜYESİ ALACAK ( 28 Aralık - 11 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "a6c6f334e597871e": {
+    "id": "a6c6f334e597871e",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "MERSİN ÜNİVERSİTESİ 5 ÖĞRETİM ELEMANI ALACAK ( 28 Aralık - 11 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "bb4742c55279e437": {
+    "id": "bb4742c55279e437",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "BİLECİK İL ÖZEL İDARESİ 4 SÖZLEŞMELİ PERSONEL ALACAK ( 8 Şubat - 12 Şubat)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "2a28295a17446569": {
+    "id": "2a28295a17446569",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "ÇANDIR (YOZGAT) BELEDİYE BAŞKANLIĞI 1 SÖZLEŞMELİ PERSONEL ALACAK ( 1 Şubat - 4 Şubat)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "204feaf24cdeae63": {
+    "id": "204feaf24cdeae63",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "TÜRK-ALMAN ÜNİVERSİTESİ 1 ÖĞRETİM ELEMANI ALACAK ( 28 Aralık - 11 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
    "a852a47395ea0a0c": {
     "id": "a852a47395ea0a0c",
     "kaynak": "Kamu İlan (resmî)",
@@ -583,51 +1439,11 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
-   "1c4875047c56c3d1": {
-    "id": "1c4875047c56c3d1",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "DÜZCE ÜNİVERSİTESİ 42 ÖĞRETİM ÜYESİ ALACAK ( 25 Aralık - 8 Ocak)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "c7daf2ecf9bd1e8d": {
-    "id": "c7daf2ecf9bd1e8d",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "GEBZE TEKNİK ÜNİVERSİTESİ 5 ADET ÖĞRETİM ÜYESİ ALACAK ( 25 Aralık - 11 Ocak)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
    "b3ae877bacc1d20d": {
     "id": "b3ae877bacc1d20d",
     "kaynak": "Kamu İlan (resmî)",
     "kategori": "Akademik",
     "baslik": "MİLLİ SAVUNMA ÜNİVERSİTESİ 61 ÖĞRETİM ELEMANI ALACAK ( 25 Aralık - 8 Ocak)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "6cf32125dff7ff87": {
-    "id": "6cf32125dff7ff87",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "BOĞAZİÇİ ÜNİVERSİTESİ 3 ARAŞTIRMA GÖREVLİSİ ALACAK ( 25 Aralık - 8 Ocak)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "a8ccbdd1f27734c9": {
-    "id": "a8ccbdd1f27734c9",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "DÜZCE ÜNİVERSİTESİ 6 ÖĞRETİM ELEMANI ALACAK ( 25 Aralık - 8 Ocak)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "32fa8de1129e0b4d": {
-    "id": "32fa8de1129e0b4d",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "GEBZE TEKNİK ÜNİVERSİTESİ 5 ADET ÖĞRETİM ELEMANI ALACAK ( 25 Aralık - 11 Ocak)",
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
@@ -647,11 +1463,43 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
-   "7146257aaab272d8": {
-    "id": "7146257aaab272d8",
+   "1c4875047c56c3d1": {
+    "id": "1c4875047c56c3d1",
     "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "SİİRT ÜNİVERSİTESİ DÜZELTME İLANI ( 24 Aralık - 5 Ocak)",
+    "kategori": "Akademik",
+    "baslik": "DÜZCE ÜNİVERSİTESİ 42 ÖĞRETİM ÜYESİ ALACAK ( 25 Aralık - 8 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "a8ccbdd1f27734c9": {
+    "id": "a8ccbdd1f27734c9",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "DÜZCE ÜNİVERSİTESİ 6 ÖĞRETİM ELEMANI ALACAK ( 25 Aralık - 8 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "6cf32125dff7ff87": {
+    "id": "6cf32125dff7ff87",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "BOĞAZİÇİ ÜNİVERSİTESİ 3 ARAŞTIRMA GÖREVLİSİ ALACAK ( 25 Aralık - 8 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "c7daf2ecf9bd1e8d": {
+    "id": "c7daf2ecf9bd1e8d",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "GEBZE TEKNİK ÜNİVERSİTESİ 5 ADET ÖĞRETİM ÜYESİ ALACAK ( 25 Aralık - 11 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "32fa8de1129e0b4d": {
+    "id": "32fa8de1129e0b4d",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "GEBZE TEKNİK ÜNİVERSİTESİ 5 ADET ÖĞRETİM ELEMANI ALACAK ( 25 Aralık - 11 Ocak)",
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
@@ -663,6 +1511,14 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
+   "24b7292fee126a8a": {
+    "id": "24b7292fee126a8a",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "IĞDIR ÜNİVERSİTESİ DÜZELTME İLANI ( 24 Aralık - 8 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
    "2aaffdaa784b25dc": {
     "id": "2aaffdaa784b25dc",
     "kaynak": "Kamu İlan (resmî)",
@@ -671,27 +1527,19 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
-   "1c1584e97c3350b9": {
-    "id": "1c1584e97c3350b9",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "NECMETTİN ERBAKAN ÜNİVERSİTESİ 22 ÖĞRETİM ÜYESİ ALACAK ( 23 Aralık - 7 Ocak)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "7d0398a885ae1c01": {
-    "id": "7d0398a885ae1c01",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ ÖĞRETİM ÜYESİ ALIMI İLANI ( 23 Aralık - 6 Ocak)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "b57e2bfd422154f8": {
-    "id": "b57e2bfd422154f8",
+   "7146257aaab272d8": {
+    "id": "7146257aaab272d8",
     "kaynak": "Kamu İlan (resmî)",
     "kategori": "Kamu personeli",
-    "baslik": "TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI 12 MEMUR ALACAK ( 1 Şubat - 5 Şubat)",
+    "baslik": "SİİRT ÜNİVERSİTESİ DÜZELTME İLANI ( 24 Aralık - 5 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "da4ab3ffb8d57e49": {
+    "id": "da4ab3ffb8d57e49",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "PAZARYOLU BELEDİYE BAŞKANLIĞI 1 MEMUR ALACAK ( 1 Şubat - 3 Şubat)",
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
@@ -711,11 +1559,35 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
-   "da4ab3ffb8d57e49": {
-    "id": "da4ab3ffb8d57e49",
+   "94577948d0caad85": {
+    "id": "94577948d0caad85",
     "kaynak": "Kamu İlan (resmî)",
     "kategori": "Kamu personeli",
-    "baslik": "PAZARYOLU BELEDİYE BAŞKANLIĞI 1 MEMUR ALACAK ( 1 Şubat - 3 Şubat)",
+    "baslik": "PAZAR (RİZE) BELEDİYE BAŞKANLIĞI 1 SÖZLEŞMELİ PERSONEL ALACAK ( 15 Şubat - 17 Şubat)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "b57e2bfd422154f8": {
+    "id": "b57e2bfd422154f8",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI 12 MEMUR ALACAK ( 1 Şubat - 5 Şubat)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "7d0398a885ae1c01": {
+    "id": "7d0398a885ae1c01",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ ÖĞRETİM ÜYESİ ALIMI İLANI ( 23 Aralık - 6 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "1c1584e97c3350b9": {
+    "id": "1c1584e97c3350b9",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "NECMETTİN ERBAKAN ÜNİVERSİTESİ 22 ÖĞRETİM ÜYESİ ALACAK ( 23 Aralık - 7 Ocak)",
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
@@ -727,51 +1599,11 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
-   "94577948d0caad85": {
-    "id": "94577948d0caad85",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "PAZAR (RİZE) BELEDİYE BAŞKANLIĞI 1 SÖZLEŞMELİ PERSONEL ALACAK ( 15 Şubat - 17 Şubat)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
    "905d43f85bc49620": {
     "id": "905d43f85bc49620",
     "kaynak": "Kamu İlan (resmî)",
     "kategori": "Akademik",
     "baslik": "ANADOLU ÜNİVERSİTESİ 30 ÖĞRETİM ÜYESİ ALACAK ( 22 Aralık - 5 Ocak)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "679813ee87aab40a": {
-    "id": "679813ee87aab40a",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK ( 22 Aralık - 6 Ocak)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "a66d03b373d4a501": {
-    "id": "a66d03b373d4a501",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ 8 ÖĞRETİM ELEMANI ALACAK ( 22 Aralık - 6 Ocak)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "e7085380364003e4": {
-    "id": "e7085380364003e4",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "KAFKAS ÜNİVERSİTESİ KAFKAS ÜNİVERSİTESİ DÜZELTME İLANI ( 22 Aralık - 28 Aralık)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "3b9ccd8146c4e58d": {
-    "id": "3b9ccd8146c4e58d",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "MERSİN ÜNİVERSİTESİ İPTAL İLANI ( 22 Aralık - 29 Aralık)",
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
@@ -783,19 +1615,11 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
-   "695c881aa430f225": {
-    "id": "695c881aa430f225",
+   "a66d03b373d4a501": {
+    "id": "a66d03b373d4a501",
     "kaynak": "Kamu İlan (resmî)",
     "kategori": "Akademik",
-    "baslik": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ 17 ÖĞRETİM ÜYESİ ALACAK ( 22 Aralık - 5 Ocak)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "c5ca4f150754c80d": {
-    "id": "c5ca4f150754c80d",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "SİİRT ÜNİVERSİTESİ 58 ÖĞRETİM ELEMANI ALACAK ( 22 Aralık - 5 Ocak)",
+    "baslik": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ 8 ÖĞRETİM ELEMANI ALACAK ( 22 Aralık - 6 Ocak)",
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
@@ -807,11 +1631,27 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
-   "bf0bff254355be13": {
-    "id": "bf0bff254355be13",
+   "c5ca4f150754c80d": {
+    "id": "c5ca4f150754c80d",
     "kaynak": "Kamu İlan (resmî)",
     "kategori": "Akademik",
-    "baslik": "GEBZE TEKNİK ÜNİVERSİTESİ 5 ADET ÖĞRETİM ÜYESİ ALACAK ( 21 Aralık - 5 Ocak)",
+    "baslik": "SİİRT ÜNİVERSİTESİ 58 ÖĞRETİM ELEMANI ALACAK ( 22 Aralık - 5 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "679813ee87aab40a": {
+    "id": "679813ee87aab40a",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK ( 22 Aralık - 6 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "695c881aa430f225": {
+    "id": "695c881aa430f225",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ 17 ÖĞRETİM ÜYESİ ALACAK ( 22 Aralık - 5 Ocak)",
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
@@ -847,6 +1687,14 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
+   "bf0bff254355be13": {
+    "id": "bf0bff254355be13",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "GEBZE TEKNİK ÜNİVERSİTESİ 5 ADET ÖĞRETİM ÜYESİ ALACAK ( 21 Aralık - 5 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
    "ee271b4ebfc384a5": {
     "id": "ee271b4ebfc384a5",
     "kaynak": "Kamu İlan (resmî)",
@@ -860,6 +1708,22 @@
     "kaynak": "Kamu İlan (resmî)",
     "kategori": "Akademik",
     "baslik": "NECMETTİN ERBAKAN ÜNİVERSİTESİ 02.12.2026 TARİH VE 33448 SAYILI RESMİ GAZETE YAYIMLANAN 1 ADET ARAŞTIRMA GÖREVLİSİ KADROSUNUN İLAN İPTALİ ( 19 Aralık - 4 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "356303ed020c5730": {
+    "id": "356303ed020c5730",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "BURSA TEKNİK ÜNİVERSİTESİ 1 ÖĞRETİM ÜYESİ ALACAK ( 18 Aralık - 1 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "63c7b460d3584957": {
+    "id": "63c7b460d3584957",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "GAZİANTEP ÜNİVERSİTESİ 40 ÖĞRETİM ÜYESİ ALACAK ( 18 Aralık - 4 Ocak)",
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
@@ -879,30 +1743,6 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
-   "63c7b460d3584957": {
-    "id": "63c7b460d3584957",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "GAZİANTEP ÜNİVERSİTESİ 40 ÖĞRETİM ÜYESİ ALACAK ( 18 Aralık - 4 Ocak)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "356303ed020c5730": {
-    "id": "356303ed020c5730",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "BURSA TEKNİK ÜNİVERSİTESİ 1 ÖĞRETİM ÜYESİ ALACAK ( 18 Aralık - 1 Ocak)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "85fff580512311fb": {
-    "id": "85fff580512311fb",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "KADIKÖY (İSTANBUL) BELEDİYE BAŞKANLIĞI 31 ZABITA MEMURU ALACAK ( 15 Mart - 19 Mart)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
    "b3d8cf6fb0225d10": {
     "id": "b3d8cf6fb0225d10",
     "kaynak": "Kamu İlan (resmî)",
@@ -919,27 +1759,11 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
-   "13a756d13b3a22df": {
-    "id": "13a756d13b3a22df",
+   "85fff580512311fb": {
+    "id": "85fff580512311fb",
     "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "BOĞAZİÇİ ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK ( 16 Aralık - 30 Aralık)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "e779821cc6a6f6dc": {
-    "id": "e779821cc6a6f6dc",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 1 ÖĞRETİM ELEMANI ALACAK ( 16 Aralık - 30 Aralık)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "3716d962a398ee81": {
-    "id": "3716d962a398ee81",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "BOLU ABANT İZZET BAYSAL ÜNİVERSİTESİ 64 ÖĞRETİM ÜYESİ ALACAK ( 16 Aralık - 30 Aralık)",
+    "kategori": "Kamu personeli",
+    "baslik": "KADIKÖY (İSTANBUL) BELEDİYE BAŞKANLIĞI 31 ZABITA MEMURU ALACAK ( 15 Mart - 19 Mart)",
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
@@ -975,83 +1799,35 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
+   "3716d962a398ee81": {
+    "id": "3716d962a398ee81",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "BOLU ABANT İZZET BAYSAL ÜNİVERSİTESİ 64 ÖĞRETİM ÜYESİ ALACAK ( 16 Aralık - 30 Aralık)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "13a756d13b3a22df": {
+    "id": "13a756d13b3a22df",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "BOĞAZİÇİ ÜNİVERSİTESİ 2 ÖĞRETİM ELEMANI ALACAK ( 16 Aralık - 30 Aralık)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "e779821cc6a6f6dc": {
+    "id": "e779821cc6a6f6dc",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Akademik",
+    "baslik": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 1 ÖĞRETİM ELEMANI ALACAK ( 16 Aralık - 30 Aralık)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
    "54f93521d1a2f25f": {
     "id": "54f93521d1a2f25f",
     "kaynak": "Kamu İlan (resmî)",
     "kategori": "Kamu personeli",
     "baslik": "EMİRDAĞ BELEDİYE BAŞKANLIĞI 2 SÖZLEŞMELİ PERSONEL ALACAK ( 20 Ocak - 22 Ocak)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "d50bdf65e0fd1653": {
-    "id": "d50bdf65e0fd1653",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 4 ÖĞRETİM ÜYESİ ALACAK ( 15 Aralık - 29 Aralık)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "b63b14b56e2b8053": {
-    "id": "b63b14b56e2b8053",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "GİRESUN ÜNİVERSİTESİ 16 ÖĞRETİM ÜYESİ ALACAK ( 15 Aralık - 29 Aralık)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "9fded49a8e036162": {
-    "id": "9fded49a8e036162",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 5 UYGULAMALI BİRİM ÖĞRETİM ELEMANI ALACAK ( 15 Aralık - 29 Aralık)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "f7eafe2a61ed6e48": {
-    "id": "f7eafe2a61ed6e48",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ 30 ARAŞTIRMA GÖREVLİSİ ALACAK ( 15 Aralık - 29 Aralık)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "6a165165be703df7": {
-    "id": "6a165165be703df7",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ 7 ÖĞRETİM ELEMANI ALACAK ( 14 Aralık - 28 Aralık)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "1369acd71be63c04": {
-    "id": "1369acd71be63c04",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "KAFKAS ÜNİVERSİTESİ KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK ( 14 Aralık - 28 Aralık)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "fef2a6c9d7bd98e0": {
-    "id": "fef2a6c9d7bd98e0",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "BALIKESİR ÜNİVERSİTESİ 5 ÖĞRETİM ÜYESİ ALACAK ( 14 Aralık - 28 Aralık)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "20c6d8afb867653e": {
-    "id": "20c6d8afb867653e",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK ( 14 Aralık - 28 Aralık)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "83f567ae0f2765e5": {
-    "id": "83f567ae0f2765e5",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Akademik",
-    "baslik": "ŞIRNAK ÜNİVERSİTESİ 6 ÖĞRETİM ÜYESİ ALACAK ( 14 Aralık - 28 Aralık)",
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
@@ -1095,27 +1871,19 @@
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
-   "95f3017d50097dbc": {
-    "id": "95f3017d50097dbc",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "BURSA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI 90 MEMUR ALACAK ( 4 Ocak - 8 Ocak)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
-   "e70a8cd95f146561": {
-    "id": "e70a8cd95f146561",
-    "kaynak": "Kamu İlan (resmî)",
-    "kategori": "Kamu personeli",
-    "baslik": "İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ 5 MÜFETTİŞ YARDIMCISI ALACAK ( 21 Aralık - 28 Aralık)",
-    "url": "https://kamuilan.sbb.gov.tr/",
-    "son_basvuru": null
-   },
    "5124aed513213b32": {
     "id": "5124aed513213b32",
     "kaynak": "Kamu İlan (resmî)",
     "kategori": "Kamu personeli",
     "baslik": "BAŞYAYLA BELEDİYE BAŞKANLIĞI 1 SÖZLEŞMELİ PERSONEL ALACAK ( 6 Ocak - 8 Ocak)",
+    "url": "https://kamuilan.sbb.gov.tr/",
+    "son_basvuru": null
+   },
+   "95f3017d50097dbc": {
+    "id": "95f3017d50097dbc",
+    "kaynak": "Kamu İlan (resmî)",
+    "kategori": "Kamu personeli",
+    "baslik": "BURSA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI 90 MEMUR ALACAK ( 4 Ocak - 8 Ocak)",
     "url": "https://kamuilan.sbb.gov.tr/",
     "son_basvuru": null
    },
@@ -1130,8 +1898,24 @@
   }
  },
  "YÖK": {
-  "zaman": "2026-12-27T20:04:48+00:00",
+  "zaman": "2026-12-30T10:31:52+00:00",
   "duyurular": {
+   "521fcb1d83525aa3": {
+    "id": "521fcb1d83525aa3",
+    "kaynak": "YÖK",
+    "kategori": "Akademik",
+    "baslik": "Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığınca KPSS-2026/2 Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme sonucuna göre Kurulumuz kadrolarına yerleşen adayların dikkatine:",
+    "url": "https://www.yok.gov.tr/tr/announcements/olcme-secme-ve-yerlestirme-merkezi-baskanliginca-kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-sonucuna-gore-kurulumuz-kadrolarina-yerlesen-adaylarin-dikkatine-ulPxf",
+    "son_basvuru": null
+   },
+   "9f68d6ec3bd44df9": {
+    "id": "9f68d6ec3bd44df9",
+    "kaynak": "YÖK",
+    "kategori": "Akademik",
+    "baslik": "Öncelikli Alanlardaki Doktora Programlarına Öğrenci Seçilmesi ve Araştırma Görevlisi Kadrolarına Yerleştirme İşlemleri Sonuçlanmıştır",
+    "url": "https://www.yok.gov.tr/tr/announcements/oncelikli-alanlardaki-doktora-programlarina-ogrenci-secilmesi-ve-arastirma-gorevlisi-kadrolarina-yerlestirme-islemleri-sonuclanmistir-gxRqO",
+    "son_basvuru": null
+   },
    "bf81de425f61250a": {
     "id": "bf81de425f61250a",
     "kaynak": "YÖK",
@@ -1234,22 +2018,6 @@
     "kategori": "Akademik",
     "baslik": "Çin Hükûmeti Bursu (2027-2028)",
     "url": "https://www.yok.gov.tr/tr/announcements/cin-hukumeti-bursu-2027-2028-QXPJs",
-    "son_basvuru": null
-   },
-   "a960cc55a6914923": {
-    "id": "a960cc55a6914923",
-    "kaynak": "YÖK",
-    "kategori": "Akademik",
-    "baslik": "2027 Yılı Merkezi Yönetim Bütçesi",
-    "url": "https://www.yok.gov.tr/tr/announcements/2027-yili-merkezi-yonetim-butcesi-SFo1S",
-    "son_basvuru": null
-   },
-   "1b1260959c8fdb29": {
-    "id": "1b1260959c8fdb29",
-    "kaynak": "YÖK",
-    "kategori": "Akademik",
-    "baslik": "20 Nisan 2026 Tarihli ve 33230 Sayılı Resmi Gazete'de Yayımlanan 35 Sözleşmeli Personel Alımı Yedek Aday Duyurusu",
-    "url": "https://www.yok.gov.tr/tr/announcements/20-nisan-2026-tarihli-ve-33230-sayili-resmi-gazetede-yayimlanan-35-sozlesmeli-personel-alimi-yedek-aday-duyurusu-cn1oR",
     "son_basvuru": null
    }
   }
