@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-31T14:28:22+00:00",
+ "guncelleme": "2027-01-01T14:54:42+00:00",
  "kaynaklar": {
   "ÖSYM": {
    "url": "https://www.osym.gov.tr/",
    "son_basari": "2026-12-31T14:28:22+00:00",
-   "hata": null,
-   "hata_sayisi": 0
+   "hata": "URLError: <urlopen error timed out>",
+   "hata_sayisi": 1
   },
   "YÖK": {
    "url": "https://www.yok.gov.tr/tr/announcements",
@@ -21,19 +21,19 @@
   },
   "TÜBİTAK": {
    "url": "https://tubitak.gov.tr/tr/duyuru",
-   "son_basari": "2026-12-31T14:28:22+00:00",
+   "son_basari": "2027-01-01T14:54:42+00:00",
    "hata": null,
    "hata_sayisi": 0
   },
   "Türkiye Bursları": {
    "url": "https://www.turkiyeburslari.gov.tr/",
-   "son_basari": "2026-12-31T14:28:22+00:00",
+   "son_basari": "2027-01-01T14:54:42+00:00",
    "hata": null,
    "hata_sayisi": 0
   },
   "MEB Yurt Dışı Eğitim": {
    "url": "https://yyegm.meb.gov.tr/",
-   "son_basari": "2026-12-31T14:28:22+00:00",
+   "son_basari": "2027-01-01T14:54:42+00:00",
    "hata": null,
    "hata_sayisi": 0
   },
@@ -45,18 +45,30 @@
   },
   "İŞKUR": {
    "url": "https://www.iskur.gov.tr/duyurular/",
-   "son_basari": "2026-12-31T14:28:22+00:00",
+   "son_basari": "2027-01-01T14:54:42+00:00",
    "hata": null,
    "hata_sayisi": 0
   },
   "IEU": {
    "url": "https://www.ieu.edu.tr/tr/announcements/type/all",
-   "son_basari": "2026-12-31T14:28:22+00:00",
+   "son_basari": "2027-01-01T14:54:42+00:00",
    "hata": null,
    "hata_sayisi": 0
   }
  },
  "duyurular": [
+  {
+   "id": "93bf4ffd286cb4de",
+   "kaynak": "MEB Yurt Dışı Eğitim",
+   "kategori": "Burs",
+   "baslik": "Yurt Dışı Eğitim Temsilcilerimizle Bir Araya Geldik",
+   "url": "https://yyegm.meb.gov.tr/www/yurt-disi-egitim-temsilcilerimizle-bir-araya-geldik/icerik/1216/tr",
+   "son_basvuru": null,
+   "gorulme": "2027-01-01T14:54:42+00:00",
+   "ilk_tarama": false,
+   "ilgili": false,
+   "bekliyor": false
+  },
   {
    "id": "6a86af9b7571dbf1",
    "kaynak": "ÖSYM",
